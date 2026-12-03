@@ -22,11 +22,13 @@ The report can be customized to analyze either male or female patients and is ge
 
 ## Building the Report
 
-**Requirements:** R, GNU Make, and the R packages required for the analyses and report generation.
+**Requirements:** R and GNU Make. R package dependencies are managed using `renv`.
 
-1. Clone the GitHub repository and open the project directory.
-2. Restore the project's R package environment by running `renv::restore()` in R.
-3. Open a terminal in the main project directory and run: `make`
+1. Clone the GitHub repository and open a terminal in the main project directory.
+
+2. Run `make install` to restore the R package environment using the versions specified in `renv.lock`.
+
+3. Run `make` to generate the report.
 
 The Makefile automatically executes the descriptive table and figure scripts, then renders the final HTML report.
 
