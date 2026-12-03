@@ -24,9 +24,11 @@ The report can be customized to analyze either male or female patients and is ge
 
 **Requirements:** R and GNU Make. R package dependencies are managed using `renv`.
 
-1. Clone the GitHub repository and open a terminal in the main project directory.
+1. Clone the GitHub repository to your computer.
 
-2. Run `make install` to restore the R package environment using the versions specified in `renv.lock`.
+2. Open the associated `.Rproj` file in RStudio to load the project environment.
+
+2. Open the Terminal table and run `make install` to restore the R package environment using the versions specified in `renv.lock`.
 
 3. Run `make` to generate the report.
 
