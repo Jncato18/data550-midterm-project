@@ -36,7 +36,8 @@ figure <- ggplot(data, aes(x = PATIENT_TYPE, y = AGE, fill = PATIENT_TYPE)) +
     x = "Patient type",
     y = "Age (years)"
   ) +
-  theme_bw()
+  theme_bw() + 
+  theme (plot.title = element_text(hjust = 0.5))
 
 # Save figure
 saveRDS(figure, file = "output/figure.rds")
