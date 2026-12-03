@@ -15,3 +15,8 @@ output/figure.rds: code/02_figure.R config.yml data/covid_sub.csv
 .PHONY: clean
 clean:
 	rm -f output/*.rds && rm -f report.html
+	
+# Install R package dependencies 
+.PHONY: install
+install: renv.lock
+	Rscript -e "renv::restore(prompt = FALSE)"

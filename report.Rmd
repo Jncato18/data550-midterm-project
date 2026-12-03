@@ -21,19 +21,24 @@ This report provides a descriptive summary of COVID-19 cases among **`r params$s
 
 ## Table
 
+The following table summarizes the prevalence of selected comorbidities among `r params$sex` patients with COVID-19 in Mexico. For each comorbidity, the number and percentage of patients with the condition are presented. Comorbidities are not mutually exclusive, as patients may have more than one condition
+
 ```{r descriptive-table}
 
 descriptive_table <- readRDS("output/descriptive_table.rds")
 
 knitr::kable(
-  descriptive_table,
-  caption = "Finish this after Sarah finishes table"
-)
+  descriptive_table)
 
-descriptive_table
 ```
 
 ## Figure
+
+The following boxplot compares the age distributions of
+hospitalized patients and those who returned home among
+`r params$sex` patients with COVID-19 in Mexico. The figure
+illustrates differences in median age, variability, and
+potential outliers between the two patient groups.
 
 ```{r figure, fig.align = "center"}
 
