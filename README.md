@@ -4,7 +4,7 @@
 
 This project generates an automated HTML report summarizing characteristics of COVID-19 patients in Mexico. The report includes a descriptive table summarizing the prevalence of various comorbidities and a boxplot comparing age distributions between hospitalized patients and those who returned home.
 
-The report can be customized to analyze either male or female patients and is generated using GNU Make.
+The report can be customized to analyze either male or female patients.
 
 ## Repository Structure
 
@@ -28,7 +28,7 @@ The report can be customized to analyze either male or female patients and is ge
 
 2. Open the associated `.Rproj` file in RStudio to load the project environment.
 
-2. Open the Terminal table and run `make install` to restore the R package environment using the versions specified in `renv.lock`.
+2. Open the Terminal tab and run `make install` to restore the R package environment using the versions specified in `renv.lock`.
 
 3. Run `make` to generate the report.
 
