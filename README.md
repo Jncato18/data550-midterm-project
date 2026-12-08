@@ -24,13 +24,13 @@ The report can be customized to analyze either male or female patients.
 
 **Requirements:** R, GNU Make, and pandoc (bundled with RStudio). R package dependencies are managed using `renv`.
 
-1. Clone the GitHub repository to your computer.
+1. Clone the GitHub repository to your local computer.
 
-2. Open the associated `.Rproj` file in RStudio to load the project environment.
+2. Navigate to the repository directory using `cd` in the terminal, or open the associated `.Rproj` file in RStudio to load the project environment.
 
-3. Open the Terminal tab in RStudio and run `make install` to restore the R package environment using the versions specified in `renv.lock`.
+3. In the terminal from the repository's root directory, run `make install` to restore the R package environment using the versions specified in `renv.lock`.
 
-4. Run `make` to generate the report.
+4. Run `make` to execute the analyses and generate the final report.
 
 **Note:** `make install` downloads prebuilt package binaries from CRAN when they are available. If a package has to be built from source, you will need build tools: Xcode Command Line Tools on macOS (`xcode-select --install`) or Rtools on Windows.
 
@@ -44,6 +44,6 @@ To remove generated outputs and rebuild the report from scratch, run `make clean
 
 The report can be customized by modifying the `sex` parameter in `config.yml` to either "female" or "male".
 
-After changing the configuration, run `make` again to regenerate the report.
+After changing the configuration, save the `config.yml` file and run `make` again to regenerate the report.
 
 Both analysis scripts use the selected sex to filter the dataset, and the rendering script passes the same parameter to `report.Rmd`.
