@@ -22,15 +22,17 @@ The report can be customized to analyze either male or female patients.
 
 ## Building the Report
 
-**Requirements:** R and GNU Make. R package dependencies are managed using `renv`.
+**Requirements:** R, GNU Make, and pandoc (bundled with RStudio). R package dependencies are managed using `renv`.
 
 1. Clone the GitHub repository to your computer.
 
 2. Open the associated `.Rproj` file in RStudio to load the project environment.
 
-2. Open the Terminal tab and run `make install` to restore the R package environment using the versions specified in `renv.lock`.
+3. Open the Terminal tab in RStudio and run `make install` to restore the R package environment using the versions specified in `renv.lock`.
 
-3. Run `make` to generate the report.
+4. Run `make` to generate the report.
+
+**Note:** `make install` downloads prebuilt package binaries from CRAN when they are available. If a package has to be built from source, you will need build tools: Xcode Command Line Tools on macOS (`xcode-select --install`) or Rtools on Windows.
 
 The Makefile automatically executes the descriptive table and figure scripts, then renders the final HTML report.
 
